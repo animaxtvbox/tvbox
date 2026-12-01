@@ -1,0 +1,6 @@
+{
+  "name": "Animax Latino",
+  "description": "Plataforma de streaming de anime exclusivamente con doblaje en español latino, canales de TV en vivo, modo offline y soporte Chromecast.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
